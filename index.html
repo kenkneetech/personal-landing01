@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Personal Brand</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">YN.<span class="nav-tagline">Personal Brand</span></a>
+    <ul class="nav-links">
+      <li><a href="#history">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#interests">Interests</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Say Hello →</a>
+    <button class="nav-toggle" aria-label="toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-images">
+      <div class="img-card img-card--large">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Profile" />
+      </div>
+      <div class="img-card img-card--small">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&q=80" alt="Work" />
+      </div>
+      <div class="hero-badge">
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <path id="circle" d="M 60,60 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/>
+          </defs>
+          <text font-size="12.5" fill="#c9a96e" letter-spacing="2.8">
+            <textPath href="#circle">OPEN TO WORK • OPEN TO WORK •</textPath>
+          </text>
+          <image href="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&q=80"
+                 x="22" y="22" width="76" height="76" clip-path="circle(38px at 38px 38px)"
+                 style="clip-path:circle(38px at 38px 38px)"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-headline">
+        <em>Building</em> things<br />that matter
+      </h1>
+      <p class="hero-sub">Designer · Maker · Thinker</p>
+      <a href="#history" class="hero-cta">Discover My Story <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="section" id="history">
+    <div class="section-label">01 — Personal History</div>
+    <div class="section-grid">
+      <div class="section-title-col">
+        <h2 class="section-heading">Where I've<br /><em>come from</em></h2>
+      </div>
+      <div class="section-content-col">
+        <p class="section-lead">
+          I grew up curious — always taking things apart to understand how they worked and putting them back together in new ways.
+        </p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-year">2014</span>
+            <div>
+              <strong>The Beginning</strong>
+              <p>Started exploring technology and design from an early age, fascinated by the intersection of form and function.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2018</span>
+            <div>
+              <strong>University & Growth</strong>
+              <p>Pursued a degree that sharpened my thinking. Built lifelong friendships and began my first real projects.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2021</span>
+            <div>
+              <strong>Turning Point</strong>
+              <p>Landed a role that taught me how great teams move fast and ship things people love. Never looked back.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">Now</span>
+            <div>
+              <strong>Today</strong>
+              <p>Focused on building meaningful work, collaborating with driven people, and growing every single day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section--alt" id="projects">
+    <div class="section-label">02 — Current Projects</div>
+    <div class="section-grid">
+      <div class="section-title-col">
+        <h2 class="section-heading">What I'm<br /><em>building now</em></h2>
+      </div>
+      <div class="section-content-col">
+        <p class="section-lead">
+          A handful of things keeping me busy, excited, and up past midnight.
+        </p>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-number">01</div>
+            <div class="project-tag">Design</div>
+            <h3>Brand Identity System</h3>
+            <p>Crafting a cohesive visual language for a growing startup — from logo to design tokens to component library.</p>
+            <span class="project-status project-status--active">In Progress</span>
+          </div>
+          <div class="project-card">
+            <div class="project-number">02</div>
+            <div class="project-tag">Product</div>
+            <h3>Personal Dashboard</h3>
+            <p>A custom command center for tracking goals, habits, and projects — built for the way my brain works.</p>
+            <span class="project-status project-status--active">In Progress</span>
+          </div>
+          <div class="project-card">
+            <div class="project-card--wide">
+              <div class="project-number">03</div>
+              <div class="project-tag">Writing</div>
+              <h3>Long-form Essays</h3>
+              <p>Exploring ideas at the crossroads of technology, creativity, and what it means to do meaningful work in the modern era.</p>
+              <span class="project-status project-status--soon">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERESTS -->
+  <section class="section" id="interests">
+    <div class="section-label">03 — Personal Interests</div>
+    <div class="section-grid">
+      <div class="section-title-col">
+        <h2 class="section-heading">Life<br /><em>outside work</em></h2>
+      </div>
+      <div class="section-content-col">
+        <p class="section-lead">
+          The things that recharge me, inspire me, and keep me human.
+        </p>
+        <div class="interests-list">
+          <div class="interest-item">
+            <div class="interest-icon">&#127760;</div>
+            <div>
+              <h4>Travel & Culture</h4>
+              <p>I find clarity in unfamiliar places. Each trip reshapes how I think and what I build next.</p>
+            </div>
+          </div>
+          <div class="interest-item">
+            <div class="interest-icon">&#127925;</div>
+            <div>
+              <h4>Music & Sound</h4>
+              <p>A lifelong listener and occasional creator. Music is the fastest way I know to shift my state of mind.</p>
+            </div>
+          </div>
+          <div class="interest-item">
+            <div class="interest-icon">&#128218;</div>
+            <div>
+              <h4>Reading & Ideas</h4>
+              <p>Philosophy, science, biographies, and great fiction. Books are the longest conversations I get to have.</p>
+            </div>
+          </div>
+          <div class="interest-item">
+            <div class="interest-icon">&#127939;</div>
+            <div>
+              <h4>Movement & Nature</h4>
+              <p>Running trails, hiking, swimming in cold water. Stepping away from screens to remember what's real.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <p class="contact-eyebrow">Let's connect</p>
+      <h2 class="contact-heading">Got something<br /><em>interesting?</em></h2>
+      <p class="contact-sub">I'm always open to great conversations, collaborations, and new ideas.</p>
+      <a href="mailto:hello@yourname.com" class="contact-btn">Send me a message →</a>
+      <div class="contact-links">
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Dribbble</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="nav-logo">YN.</span>
+    <span>© 2026 Your Name. All rights reserved.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
